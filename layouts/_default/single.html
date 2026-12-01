@@ -1,6 +1,6 @@
 {{ define "main" }}
 {{ if eq .Type "newsroom" }}{{ if not .Params.menu }}
-<h2>{{ .Title }}</h2>
+<h2>{{ .Title | markdownify }}</h2>
 <p>
   <i>
     <time datetime='{{ .Date.Format "2006-01-02" }}'>
