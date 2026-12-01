@@ -16,7 +16,7 @@
           </time>
         </i>
       </span>
-      <a href="{{ .Permalink }}">{{ .LinkTitle }}</a>
+      <a href="{{ .Permalink }}">{{ .LinkTitle | markdownify }}</a>
     </li>
     {{ else }}
     <li>
