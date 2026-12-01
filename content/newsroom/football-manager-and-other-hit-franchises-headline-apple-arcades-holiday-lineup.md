@@ -1,6 +1,7 @@
 +++
 title = "Franchise populer seperti Football Manager, Plants vs. Zombies, dan Prince of Persia meramaikan jajaran game seru Apple Arcade untuk musim liburan"
 linkTitle = "Football Manager menjadi headline dalam jajaran game terbaru Apple Arcade"
+slug = "football-manager-and-other-hit-franchises-headline-apple-arcades-holiday-lineup"
 date = "2026-11-11"
 tags = [
     "PEMBARUAN",
