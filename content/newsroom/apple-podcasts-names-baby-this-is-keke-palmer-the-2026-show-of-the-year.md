@@ -1,5 +1,5 @@
 +++
-title = "Apple Podcasts menobatkan Baby, this is Keke Palmer Show of the Year 2026"
+title = "Apple Podcasts menobatkan *Baby, this is Keke Palmer* Show of the Year 2026"
 date = "2026-11-17"
 slug = "apple-podcasts-names-baby-this-is-keke-palmer-the-2026-show-of-the-year"
 description = "Dipandu oleh Keke Palmer dan diproduksi oleh Wondery, podcast ini menghadirkan humor yang menular dan keingintahuan yang tulus ke dalam percakapan dengan tokoh-tokoh budaya terkemuka masa kini."
